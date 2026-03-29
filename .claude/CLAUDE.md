@@ -9,7 +9,7 @@
 ## Design System
 - **Palette family:** Earth (hue 90-120)
 - **Primary:** oklch(50% 0.07 95) | **Secondary:** oklch(30% 0.03 100)
-- **Accent:** oklch(70% 0.12 80) | **Neutral:** oklch(95% 0.008 95)
+- **Accent:** oklch(58% 0.14 80) | **Neutral:** oklch(95% 0.008 95)
 - **Heading:** Oswald | **Body:** Work Sans
 - **Profile:** earth (profile-earth.css)
 - **Mood:** grounded, monumental, precision
