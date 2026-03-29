@@ -1,0 +1,11 @@
+# Phase 3 — Plan Decisions
+- total-tasks: 15
+- tier-breakdown: 3 Tier-1, 9 Tier-2, 3 Tier-3
+- homepage-sections: 7 (hero, gallery, services, process, stats, testimonials, cta)
+- inner-pages: services (showcase-grid), about (story-image), contact (map-split)
+- anti-sameness: passed (0 violations, all 10 checks pass)
+- layout-variety: 5 distinct layouts across 7 homepage sections
+- container-width-variety: max-w-4xl, max-w-6xl, max-w-7xl, full-bleed
+- section-bg-variety: surface-1, section-bg-quarry, section-bg-dark-stone
+- density-variety: spacious (hero, cta), standard (gallery, services, process, testimonials), compact (stats)
+- brand-token-overrides: 0.6s animation, 0.10s stagger, 700 heading weight, mixed density, shadow borders, moderate hover
