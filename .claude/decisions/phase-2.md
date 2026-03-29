@@ -1,0 +1,16 @@
+# Phase 2 — Design System Decisions
+- profile: earth (profile-earth.css) — soft shadows, rounded cards, organic shapes
+- palette-primary: oklch(50% 0.07 95) — warm stone brown
+- palette-primary-light: oklch(65% 0.07 95)
+- palette-primary-muted: oklch(50% 0.035 95)
+- palette-accent: oklch(70% 0.12 80) — quarry dust gold
+- palette-accent-muted: oklch(70% 0.072 80)
+- surfaces: light theme — oklch(95%→82%) pale limestone scale
+- text: dark theme — oklch(18%→52%) stone dark scale
+- theme-name: quarry
+- heading-font: Oswald (400/500/600/700)
+- body-font: Work Sans (400/500/600/700)
+- archetype-additions: chisel-cut headings, stone-slab dividers, grain overlay, quarry-cut clip-path, section-bg-quarry, section-bg-dark-stone
+- effects-copied: all 6 (WaveDivider, GradientSweep, RingBorder, TracePath, GlowCursor, ParticleField)
+- layouts-copied: all 8 templates
+- build-status: npm run build passes

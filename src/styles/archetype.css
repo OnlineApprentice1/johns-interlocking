@@ -1,0 +1,132 @@
+/* ============================================
+   Archetype: Quarry Face — Geometric Earth
+   ============================================
+   Site-specific design additions for Johns Interlocking.
+   This file ADDS to the earth profile — it does NOT
+   redefine card/badge/button/divider base classes.
+
+   Signature moves:
+   1. Chisel-cut headings (horizontal line through text)
+   2. Stone-slab dividers (heavy textured horizontals)
+   3. Quarry-block layout cues (angular, geometric)
+   ============================================ */
+
+/* ============================================
+   CHISEL-CUT HEADINGS
+   Horizontal line through the vertical centre of
+   section headings, evoking chisel marks in stone.
+   ============================================ */
+.chisel-cut {
+  position: relative;
+  display: inline-block;
+}
+
+.chisel-cut::after {
+  content: "";
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  top: 52%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in oklch, var(--clr-accent) 40%, transparent) 15%,
+    color-mix(in oklch, var(--clr-accent) 40%, transparent) 85%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* ============================================
+   STONE-SLAB DIVIDERS
+   Heavy, textured horizontal dividers with subtle
+   offset shadow, like stacked stone slabs.
+   ============================================ */
+.divider-stone-slab {
+  width: 100%;
+  height: 6px;
+  margin-block: 0;
+  position: relative;
+  background: linear-gradient(
+    90deg,
+    var(--clr-surface-3) 0%,
+    var(--clr-primary-muted) 30%,
+    var(--clr-surface-3) 70%,
+    var(--clr-surface-4) 100%
+  );
+  box-shadow:
+    0 2px 4px color-mix(in oklch, var(--clr-surface-1) 20%, transparent),
+    0 -1px 0 color-mix(in oklch, var(--clr-surface-4) 50%, transparent);
+}
+
+/* ============================================
+   STONE GRAIN OVERLAY
+   Subtle noise texture for hero/feature sections.
+   ============================================ */
+.grain-overlay {
+  position: relative;
+}
+
+.grain-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ============================================
+   QUARRY BLOCK ACCENT
+   Angular geometric accent for special cards.
+   A subtle clip-path that cuts the corner like
+   a freshly quarried block.
+   ============================================ */
+.quarry-cut {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.5rem), calc(100% - 1.5rem) 100%, 0 100%);
+}
+
+/* ============================================
+   SECTION BACKGROUNDS — EARTH OVERRIDES
+   Additional section-bg variants that complement
+   the profile's deep/gradient/texture set.
+   ============================================ */
+
+/* Quarry: warm stone tone with angular gradient */
+.section-bg-quarry {
+  background:
+    linear-gradient(
+      165deg,
+      color-mix(in oklch, var(--clr-primary-muted) 6%, var(--clr-surface-1)) 0%,
+      var(--clr-surface-1) 60%,
+      color-mix(in oklch, var(--clr-accent-muted) 4%, var(--clr-surface-1)) 100%
+    );
+}
+
+/* Dark stone: inverted for contrast sections */
+.section-bg-dark-stone {
+  background: oklch(22% 0.02 95);
+  color: oklch(92% 0.008 95);
+}
+
+.section-bg-dark-stone .type-section,
+.section-bg-dark-stone .type-card {
+  color: oklch(95% 0.005 95);
+}
+
+.section-bg-dark-stone .type-body,
+.section-bg-dark-stone .type-body-lg {
+  color: oklch(82% 0.01 95);
+}
+
+/* ============================================
+   IMAGE TREATMENTS
+   ============================================ */
+.img-elevated {
+  box-shadow:
+    0 4px 12px color-mix(in oklch, var(--clr-surface-1) 15%, transparent),
+    0 12px 36px color-mix(in oklch, var(--clr-surface-1) 10%, transparent);
+  border-radius: 0.75rem;
+}
