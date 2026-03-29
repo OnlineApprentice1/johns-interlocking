@@ -1,0 +1,112 @@
+[
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 709749,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0mt~ph903e6x~.js",
+      ".next/static/chunks/0aiq9gq0scamd.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/services",
+    "firstLoadUncompressedJsBytes": 678024,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0pxxia6x25~4v.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/about",
+    "firstLoadUncompressedJsBytes": 674464,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0y3ssil3r.u-o.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/contact",
+    "firstLoadUncompressedJsBytes": 661803,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0u4obxz3.9tvm.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 656142,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/privacy",
+    "firstLoadUncompressedJsBytes": 656142,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  },
+  {
+    "route": "/terms",
+    "firstLoadUncompressedJsBytes": 656142,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/01xlw8hd842-c.js",
+      ".next/static/chunks/0d3shmwh5_nmn.js",
+      ".next/static/chunks/0c30hm6~uw48x.js",
+      ".next/static/chunks/11smy1ync8~1g.js",
+      ".next/static/chunks/0c5yk-ty5w4tq.js",
+      ".next/static/chunks/0dgq26a5_oy.a.js",
+      ".next/static/chunks/0zv5p1_.t81dy.js",
+      ".next/static/chunks/0o..jrxz6llpo.js",
+      ".next/static/chunks/turbopack-07~zthh4c5p5~.js"
+    ]
+  }
+]
