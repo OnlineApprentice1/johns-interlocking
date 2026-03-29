@@ -31,7 +31,7 @@ const values = [
   {
     icon: MapPin,
     heading: "Local Roots",
-    body: "John was born and raised in Brampton. His crew lives in these neighbourhoods. We have skin in the game when it comes to how this city looks.",
+    body: "John was born and raised in Brampton. His crew lives in these neighbourhoods. We have skin in the game — the way this city looks matters to us personally.",
   },
   {
     icon: ShieldCheck,

@@ -107,18 +107,20 @@
 
 /* Dark stone: inverted for contrast sections */
 .section-bg-dark-stone {
-  background: oklch(22% 0.02 95);
-  color: oklch(92% 0.008 95);
+  --dark-stone-bg: color-mix(in oklch, var(--clr-surface-1) 100%, black 78%);
+  background: var(--dark-stone-bg, var(--clr-surface-1));
+  background: color-mix(in oklch, var(--clr-text-primary) 80%, var(--clr-surface-1) 20%);
+  color: var(--clr-surface-1);
 }
 
 .section-bg-dark-stone .type-section,
 .section-bg-dark-stone .type-card {
-  color: oklch(95% 0.005 95);
+  color: var(--clr-surface-1);
 }
 
 .section-bg-dark-stone .type-body,
 .section-bg-dark-stone .type-body-lg {
-  color: oklch(82% 0.01 95);
+  color: var(--clr-surface-4);
 }
 
 /* ============================================
