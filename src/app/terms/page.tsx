@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Terms of Service",
+  title: "Terms of Service | Johns Interlocking",
+  description:
+    "Terms of Service for Johns Interlocking — the conditions under which we provide interlocking stone and hardscaping services in Brampton and GTA West.",
 };
 
 export default function TermsPage() {
@@ -98,9 +100,10 @@ export default function TermsPage() {
             contact us:
           </p>
           <ul className="list-none type-body text-base-content/80 mt-3 space-y-1.5">
-            <li>
-              <strong>{siteConfig.name}</strong>
-            </li>
+            <li><strong>{siteConfig.name}</strong></li>
+            <li>{siteConfig.address}</li>
+            <li>Phone: {siteConfig.phone}</li>
+            <li>Email: <a href={`mailto:${siteConfig.email}`} className="underline">{siteConfig.email}</a></li>
           </ul>
         </div>
       </div>

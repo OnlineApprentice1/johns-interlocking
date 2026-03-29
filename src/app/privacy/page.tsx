@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
+  title: "Privacy Policy | Johns Interlocking",
+  description:
+    "Privacy Policy for Johns Interlocking — how we collect, use, and protect your personal information in accordance with PIPEDA.",
 };
 
 export default function PrivacyPage() {
@@ -105,9 +107,10 @@ export default function PrivacyPage() {
             practices, please contact us:
           </p>
           <ul className="list-none type-body text-base-content/80 mt-3 space-y-1.5">
-            <li>
-              <strong>{siteConfig.name}</strong>
-            </li>
+            <li><strong>{siteConfig.name}</strong></li>
+            <li>{siteConfig.address}</li>
+            <li>Phone: {siteConfig.phone}</li>
+            <li>Email: <a href={`mailto:${siteConfig.email}`} className="underline">{siteConfig.email}</a></li>
           </ul>
         </div>
       </div>

@@ -1,22 +1,33 @@
 "use client";
 
-import { motion, useInView, useReducedMotion, type Variants } from "framer-motion";
+import {
+  motion,
+  useInView,
+  useReducedMotion,
+  type Variants,
+  type Transition,
+} from "framer-motion";
 import { useRef, type ReactNode } from "react";
 
-type AnimationType =
+export type AnimationType =
   | "fade-up"
   | "slide-left"
   | "slide-right"
   | "scale-up"
+  | "clip-reveal"
   | "blur-sharpen"
   | "rotate-in"
-  | "clip-reveal"
   | "none";
 
-const variants: Record<
-  Exclude<AnimationType, "none" | "clip-reveal">,
-  Variants
-> = {
+interface RevealProps {
+  children: ReactNode;
+  animation?: AnimationType;
+  delay?: number;
+  duration?: number;
+  className?: string;
+}
+
+const variants: Record<Exclude<AnimationType, "none" | "clip-reveal">, Variants> = {
   "fade-up": {
     hidden: { opacity: 0, y: 30 },
     visible: { opacity: 1, y: 0 },
@@ -48,20 +59,14 @@ const clipRevealVariants: Variants = {
   visible: { clipPath: "inset(0 0 0% 0)" },
 };
 
-interface RevealProps {
-  children: ReactNode;
-  animation?: AnimationType;
-  delay?: number;
-  className?: string;
-}
-
 export default function Reveal({
   children,
   animation = "fade-up",
   delay = 0,
+  duration = 0.6,
   className,
 }: RevealProps) {
-  const ref = useRef(null);
+  const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const prefersReducedMotion = useReducedMotion();
 
@@ -76,13 +81,18 @@ export default function Reveal({
   const animVariants =
     animation === "clip-reveal" ? clipRevealVariants : variants[animation];
 
+  const transition: Transition =
+    animation === "blur-sharpen"
+      ? { duration, ease: "easeOut", delay }
+      : { type: "spring", stiffness: 100, damping: 20, delay };
+
   return (
     <motion.div
       ref={ref}
       initial="hidden"
       animate={isInView ? "visible" : "hidden"}
       variants={animVariants}
-      transition={{ type: "spring", stiffness: 100, damping: 20, delay }}
+      transition={transition}
       className={className}
     >
       {children}
