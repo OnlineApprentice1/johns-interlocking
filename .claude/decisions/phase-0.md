@@ -1,0 +1,24 @@
+# Phase 0 — Intake Decisions
+- business: "Johns Interlocking"
+- trade: interlocking stone & hardscaping
+- location: Brampton, Ontario
+- service-area: Brampton, Mississauga, Caledon, Bolton, Georgetown — GTA West
+- owner: John Caruso
+- mood: grounded, monumental, precision
+- archetype: quarry-face-geometric-earth
+- hero-concept: angular-interlocking-blocks (clip-path geometric shapes in stone tones)
+- palette-family: earth
+- palette-primary: oklch(50% 0.07 95) — warm stone brown
+- palette-secondary: oklch(30% 0.03 100) — raw granite dark
+- palette-accent: oklch(70% 0.12 80) — quarry dust gold
+- palette-neutral: oklch(95% 0.008 95) — pale limestone
+- heading-font: Oswald (condensed, muscular)
+- body-font: Work Sans (professional, stable)
+- section-order: hero → gallery → services → process → stats → testimonials → cta
+- signature-moves: quarry-block-layout, chisel-cut-headings, stone-slab-dividers
+- animation-assignments: hero=clip-reveal+parallax, gallery=scale-up+wave, services=slide-left+cascade, process=fade-up+cascade, stats=blur-sharpen+counter+fan, testimonials=rotate-in+wave, cta=none
+- services-count: 5
+- services: driveways, patios, walkways, retaining walls, steps & porches
+- inner-page-layouts: services=showcase-grid, about=story-image, contact=map-split
+- testimonial-style: google-review-quotes (5-6)
+- faq-count: 8 (on services page, not homepage)
